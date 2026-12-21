@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jelajah Nusa Travel | Paket wisata Indonesia</title>
+<meta name="description" content="Paket tour ke Bali, Labuan Bajo, Yogyakarta, dan Bromo. Pesan lewat WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef7f6;--card:#fff;--ink:#0b3038;--sea:#08606e;--sun:#ffc53d;--line:#b9d6d5}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#07242b;--card:#0d323b;--ink:#e6f4f2;--sea:#0a4f5b;--line:#2a5861}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 'Bricolage Grotesque',system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+.w{max-width:960px;margin:auto;padding:0 20px}
+a{color:inherit}
+header{background:var(--sea);color:#fff}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:18px}
+nav a{text-decoration:none;margin-right:16px}
+.hero{padding-top:72px;padding-bottom:80px}
+h1{font-size:clamp(2.4rem,8vw,5rem);line-height:1;font-weight:800;max-width:12ch}
+.hero p{max-width:46ch;margin:20px 0 28px}
+h2{font-size:2rem;margin-bottom:24px}
+section{padding-top:64px}
+.btn{display:inline-block;background:var(--sun);color:#0b3038;border:0;border-radius:6px;padding:12px 22px;font:600 1rem inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.tiket{display:grid;grid-template-columns:1fr 220px;background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:16px}
+.tiket>div{padding:22px}
+.tiket>div+div{border-left:2px dashed var(--line)}
+h3{font-size:1.5rem;line-height:1.2}
+.harga{font-size:1.5rem;font-weight:800;margin-bottom:10px}
+ol{padding-left:22px}
+li{margin-bottom:8px}
+form{display:grid;gap:12px;max-width:460px}
+label{display:grid;gap:4px}
+input,select{font:inherit;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+footer{padding:48px 0 24px;font-size:.9rem}
+@media(max-width:600px){.tiket{grid-template-columns:1fr}.tiket>div+div{border-left:0;border-top:2px dashed var(--line)}}
+</style>
+</head>
+<body>
+<header>
+  <nav class="w">
+    <strong>Jelajah Nusa Travel</strong>
+    <div><a href="#paket">Paket</a><a href="#cara">Cara pesan</a><a href="#pesan">Pesan</a></div>
+  </nav>
+  <div class="w hero">
+    <h1>Liburan ke pulau impian, tanpa repot</h1>
+    <p>Kami urus hotel, transportasi, dan pemandu. Anda cukup pilih tujuan dan tanggal berangkat.</p>
+    <a class="btn" href="#paket">Lihat paket</a>
+  </div>
+</header>
+<main class="w">
+  <section id="paket">
+    <h2>Paket populer</h2>
+    <article class="tiket">
+      <div><h3>Bali: Ubud dan Nusa Penida</h3><p>4 hari 3 malam. Sawah Tegalalang, Pantai Kelingking, hotel dan sarapan.</p></div>
+      <div><p class="harga">Rp3.250.000</p><a class="btn" href="#pesan" data-p="Bali">Pilih Bali</a></div>
+    </article>
+    <article class="tiket">
+      <div><h3>Labuan Bajo: berlayar ke Komodo</h3><p>3 hari 2 malam. Menginap di kapal, Pulau Padar, snorkeling.</p></div>
+      <div><p class="harga">Rp4.500.000</p><a class="btn" href="#pesan" data-p="Labuan Bajo">Pilih Labuan Bajo</a></div>
+    </article>
+    <article class="tiket">
+      <div><h3>Yogyakarta: candi dan kuliner</h3><p>3 hari 2 malam. Borobudur, Prambanan, Malioboro.</p></div>
+      <div><p class="harga">Rp1.850.000</p><a class="btn" href="#pesan" data-p="Yogyakarta">Pilih Yogyakarta</a></div>
+    </article>
+    <article class="tiket">
+      <div><h3>Bromo: matahari terbit</h3><p>2 hari 1 malam. Jip, Penanjakan, lautan pasir.</p></div>
+      <div><p class="harga">Rp1.200.000</p><a class="btn" href="#pesan" data-p="Bromo">Pilih Bromo</a></div>
+    </article>
+    <p>Harga per orang, belum termasuk tiket pesawat.</p>
+  </section>
+  <section id="cara">
+    <h2>Cara pesan</h2>
+    <ol>
+      <li>Pilih paket dan isi formulir di bawah.</li>
+      <li>Kirim pesan yang sudah tersusun lewat WhatsApp.</li>
+      <li>Kami konfirmasi jadwal dan rincian pembayaran.</li>
+    </ol>
+  </section>
+  <section id="pesan">
+    <h2>Pesan perjalanan Anda</h2>
+    <form id="f">
+      <label>Nama<input id="nama" required></label>
+      <label>Tujuan<select id="tujuan"><option>Bali</option><option>Labuan Bajo</option><option>Yogyakarta</option><option>Bromo</option></select></label>
+      <label>Tanggal berangkat<input id="tgl" type="date" required></label>
+      <label>Jumlah orang<input id="jml" type="number" min="1" value="2" required></label>
+      <button class="btn">Kirim lewat WhatsApp</button>
+    </form>
+  </section>
+  <footer>© 2026 Jelajah Nusa Travel</footer>
+</main>
+<script>
+const WA = "6283840772832"; // Nomor WhatsApp pemesanan
+document.querySelectorAll("[data-p]").forEach(a => a.onclick = () => tujuan.value = a.dataset.p);
+f.onsubmit = e => {
+  e.preventDefault();
+  const teks = `Halo, saya ${nama.value}. Saya ingin pesan paket ${tujuan.value} untuk ${jml.value} orang, berangkat ${tgl.value}.`;
+  location.href = `https://wa.me/${WA}?text=${encodeURIComponent(teks)}`;
+};
+</script>
+</body>
+</html>
